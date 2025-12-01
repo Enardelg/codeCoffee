@@ -10,7 +10,7 @@ function Header() {
     <nav>
       <div className="nav-inner">
         <div className="logo">
-          <Link to="/">CAFE BAR</Link>
+          <Link to="/">CAFE DE ESPECIALIDAD</Link>
         </div>
         <ul>
           <li>
