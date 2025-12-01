@@ -27,10 +27,9 @@ function Inicio() {
     <section>
       <div className="hero">
         <div className="hero-text">
-          <h1>Bienvenido a Cafe Bar</h1>
+          <h1>Bienvenido a Code Coffee</h1>
           <p>
-            Una demo de e-commerce en React con login, carrito y base de datos
-            en Supabase.
+           El único lugar donde el talento se sirve caliente.
           </p>
           <Link to="/servicios">
             <button style={{ marginTop: "1rem" }}>Ver menú completo</button>
